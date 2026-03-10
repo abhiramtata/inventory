@@ -16,7 +16,7 @@ function Dashboard() {
       {error && (
         <div className="error row">
           <span>{error}</span>
-          <button onClick={reload}>Retry</button>
+          <button onClick={reload}>Retryy</button>
         </div>
       )}
 
