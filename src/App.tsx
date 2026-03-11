@@ -4,7 +4,7 @@ import ProductForm from "./components/ProductForm";
 import ProductTable from "./components/ProductTable";
 import { Product } from "./types";
 import "./App.css";
-
+//
 function Dashboard() {
   const { error, reload } = useProducts();
   const [editing, setEditing] = useState<Product | null>(null);
